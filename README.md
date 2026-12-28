@@ -31,7 +31,7 @@
 └─$ cat profile.txt
 ```
 
-I'm **Jabez Gabrielraj E**, a Computer Science undergraduate specializing in **Cybersecurity** at **Karunya Institute of Technology and Sciences**, and a **Cybersecurity Analyst Intern** at **ZyrOps LLP**.
+I'm **Jabez Gabrielraj E**, a Computer Science undergraduate specializing in **Cybersecurity** at **Karunya Institute of Technology and Sciences**, and a **Cybersecurity & Linux Infrastructure Security Intern** at **Quantis Sphere** (previously **Cybersecurity Intern** at **ZyrOps LLP**).
 
 I work at the intersection of **offensive/defensive security, Linux & cloud infrastructure, and applied AI**—building tools that detect threats, score risk, and automate security analysis.
 
@@ -91,10 +91,13 @@ Python security tooling for automated phishing detection, URL/payload inspection
 
 ## Experience & Focus
 
-| Role / Program | Organization | Focus |
-| :--- | :--- | :--- |
-| **Cybersecurity Analyst Intern** | **ZyrOps LLP** | Security operations, Linux hardening, cloud infrastructure |
-| **B.Tech CS (Cybersecurity)** | **Karunya Institute of Technology and Sciences** | Systems security, cryptography, AI-driven defense |
+| Role / Program | Organization | Timeline | Focus |
+| :--- | :--- | :--- | :--- |
+| **Cybersecurity & Linux Infrastructure Security Intern** | **Quantis Sphere** | `Sep 2026 – Present` | Linux hardening, configuration audits, zero-trust access, telemetry |
+| **Technical Coordinator — Cyber Security Club** | **Computer Innovation and Research Association** | `Sep 2026 – Present` | Technical workshops, CTF challenges, system defense bootcamps |
+| **Cyber Security Awareness Lead** | **IEEE Computer Society** | `Sep 2026 – Present` | Social engineering defense, credential security, digital hygiene |
+| **Cybersecurity Intern** | **ZyrOps LLP** | `May 2026 – Aug 2026` | Security operations, Linux & cloud operational workflows |
+| **B.Tech CS (Cybersecurity)** | **Karunya Institute of Technology and Sciences** | `Jul 2025 – Jun 2029` | Systems security, cryptography, AI-driven defense (`CGPA 8.38`) |
 
 **Currently Exploring:** `Linux Internals` • `Offensive Security` • `Cloud Infrastructure` • `Malware & YARA` • `AI Security`
 
