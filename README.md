@@ -115,7 +115,7 @@ Python security tooling for automated phishing detection, URL/payload inspection
 
 <p align="center">
   <a href="https://github.com/cyber-jabez">
-    <img src="https://ssr-contributions-svg.vercel.app/_/cyber-jabez?chart=3dbar&format=svg&theme=dark&widget_size=large" alt="cyber-jabez's GitHub Contribution Grid" />
+    <img src="./assets/contributions-dark.svg" alt="cyber-jabez's GitHub Contribution Grid" width="100%" />
   </a>
 </p>
 
