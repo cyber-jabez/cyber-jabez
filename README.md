@@ -52,7 +52,7 @@ AI-powered transaction fraud detection & risk scoring platform built for the **R
 </td>
 <td width="50%" valign="top">
 
-### 🧬 [Sandbox Malware Analysis](https://github.com/cyber-jabez/sandbox-malware-analysis)
+### 🧬 Sandbox Malware Analysis *(Private)*
 Automated malware analysis environment with custom **YARA** rules for static & behavioral threat classification.
 <br/><sub>`YARA` • `Malware Analysis` • `Threat Intel`</sub>
 
@@ -69,7 +69,7 @@ Computer vision system using temporal analysis to detect, track, and explain ano
 </td>
 <td width="50%" valign="top">
 
-### 🎣 [Phishing-Guard](https://github.com/cyber-jabez/Phishing-Guard) & [RiskRank](https://github.com/cyber-jabez/RiskRank)
+### 🎣 [Phishing-Guard](https://github.com/cyber-jabez/Phishing-Guard) & RiskRank *(Private)*
 Python security tooling for automated phishing detection, URL/payload inspection, and quantitative risk ranking.
 <br/><sub>`Python` • `AppSec` • `Automation`</sub>
 
@@ -105,8 +105,8 @@ Python security tooling for automated phishing detection, URL/payload inspection
 ## <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="28"/> GitHub Telemetry
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=cyber-jabez&show_icons=true&bg_color=0A0A0A&title_color=FACC15&icon_color=EF4444&text_color=F3F4F6&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyber-jabez&layout=compact&bg_color=0A0A0A&title_color=FACC15&text_color=F3F4F6&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats-salesp07.vercel.app/api?username=cyber-jabez&show_icons=true&bg_color=0A0A0A&title_color=FACC15&icon_color=EF4444&text_color=F3F4F6&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=cyber-jabez&layout=compact&bg_color=0A0A0A&title_color=FACC15&text_color=F3F4F6&hide_border=true" />
 </p>
 
 <p align="center">
@@ -115,7 +115,7 @@ Python security tooling for automated phishing detection, URL/payload inspection
 
 <p align="center">
   <a href="https://github.com/cyber-jabez">
-    <img src="https://ghchart.rshah.org/cyber-jabez" alt="cyber-jabez's GitHub Contribution Grid" />
+    <img src="https://ghchart.rshah.org/DC2626/cyber-jabez" alt="cyber-jabez's GitHub Contribution Grid" />
   </a>
 </p>
 
